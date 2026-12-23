@@ -1,0 +1,8 @@
+dataset: BraTS-2025-MET
+project_root: ../..
+raw_root: raw/BraTS-2025-MET
+output_root: prepared/BraTS-2025-MET
+split_root: splits/BraTS-2025-MET
+workers: 1
+minimum_size: 128
+target_spacing_xyz_mm: [0.8593999743461609, 0.8984000086784363, 1.0]

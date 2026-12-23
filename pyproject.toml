@@ -1,0 +1,20 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 88
+extend-exclude = [".validation", "prepared", "raw", "data_b2nd", "runs", "results", "build"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "W505"]
+
+[tool.ruff.lint.pycodestyle]
+max-doc-length = 128
+
+[tool.pyright]
+typeCheckingMode = "standard"
+pythonVersion = "3.14"
+include = ["models", "source", "scripts", "pretrain.py", "finetune.py", "evaluate.py", "tests"]
+exclude = ["**/__pycache__", "**/build", ".validation"]

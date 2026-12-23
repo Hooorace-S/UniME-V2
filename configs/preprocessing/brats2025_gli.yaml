@@ -1,0 +1,7 @@
+dataset: BraTS-2025-GLI
+project_root: ../..
+raw_root: raw/BraTS-2025-GLI
+output_root: prepared/BraTS-2025-GLI
+split_root: splits/BraTS-2025-GLI
+workers: 1
+minimum_size: 128

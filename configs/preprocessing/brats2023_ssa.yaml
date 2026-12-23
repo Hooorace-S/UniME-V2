@@ -1,0 +1,7 @@
+dataset: BraTS-2023-SSA
+project_root: ../..
+raw_root: raw/BraTS-2023-SSA
+output_root: prepared/BraTS-2023-SSA
+split_root: splits/BraTS-2023-SSA
+workers: 1
+minimum_size: 128

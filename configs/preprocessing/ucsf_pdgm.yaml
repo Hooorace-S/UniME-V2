@@ -1,0 +1,8 @@
+dataset: UCSF-PDGM
+project_root: ../..
+raw_root: raw/UCSF-PDGM
+output_root: prepared/UCSF-PDGM
+# Only zero_shot_test.txt is read. The converter writes all three prepared lists.
+split_root: splits/UCSF-PDGM
+workers: 1
+minimum_size: 128

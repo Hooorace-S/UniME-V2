@@ -1,0 +1,16 @@
+SageAttention
+Copyright (c) 2024 by SageAttention team.
+Copyright 2024 Jintao Zhang, Haofeng Huang.
+
+This package adapts the FP8 inference path from SageAttention 2.2.0
+(https://github.com/thu-ml/SageAttention). The Apache License, Version 2.0
+is included in LICENSE.
+
+UniME-V2 builds the two native extensions locally and registers operators
+under a separate namespace for each model size. The CUDA launchers use
+PyTorch's current stream and validate packed buffers. The Python adapter
+checks attention geometry and restores the caller's CUDA device. The
+quantizers handle zero-range value channels and masked Triton lanes.
+
+The original attribution notices in csrc are retained, including those
+for FlashInfer, the vLLM team and NVIDIA's FasterTransformer.

@@ -1,0 +1,8 @@
+dataset: BraTS-2024-GoAT
+project_root: ../..
+raw_root: raw/BraTS-2024-GoAT
+output_root: prepared/BraTS-2024-GoAT
+split_root: splits/BraTS-2024-GoAT
+workers: 1
+minimum_size: 128
+exclude_cases: [BraTS-GoAT-01559]

@@ -1,0 +1,5 @@
+-r requirements.txt
+pytest>=8
+flake8==7.1.1
+ruff>=0.12
+pyright==1.1.408

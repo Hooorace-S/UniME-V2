@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 398.2222 384">
+  <style>@media (prefers-color-scheme: dark) { svg { color: #f0f6fc; } }</style>
+  <path transform="matrix(.711111,0,0,.711111,17.06666,9.955597)" stroke-width="24" stroke-linecap="square" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="currentColor" d="M121 90V30H247L268 0H391V60H298L278 90Z"/>
+  <path transform="matrix(.711111,0,0,.711111,17.06666,9.955597)" stroke-width="24" stroke-linecap="square" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="currentColor" d="M91 150V90H278L298 60H421V120H328L308 150Z"/>
+  <path transform="matrix(.711111,0,0,.711111,17.06666,9.955597)" stroke-width="24" stroke-linecap="square" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="currentColor" d="M61 270V150H308L328 120H451V270H315L305 300H207L197 270Z"/>
+  <path transform="matrix(.711111,0,0,.711111,17.06666,9.955597)" stroke-width="24" stroke-linecap="square" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="currentColor" d="M0 270 61 180V270Z"/>
+  <path transform="matrix(.711111,0,0,.711111,17.06666,9.955597)" stroke-width="24" stroke-linecap="square" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="currentColor" d="M451 180V270H512Z"/>
+  <path transform="matrix(.711111,0,0,.711111,17.06666,9.955597)" stroke-width="24" stroke-linecap="square" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="currentColor" d="M0 270H197L207 300H305L315 270H512V512H0Z"/>
+  <path transform="matrix(.711111,0,0,.711111,17.06666,9.955597)" d="M181 360H331V390H181Z"/>
+</svg>
