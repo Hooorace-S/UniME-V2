@@ -1,5 +1,3 @@
-# UniME-V2
-
 Official implementation of **UniME-V2: Unlocking the Potential of Two-Stage Heterogeneous Learning for Brain Tumor Segmentation with Missing Modalities**.
 
 ---
